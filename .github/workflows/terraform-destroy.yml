@@ -1,4 +1,4 @@
-name: Terraform Destroy
+name: Delete
 
 on:
   workflow_dispatch:

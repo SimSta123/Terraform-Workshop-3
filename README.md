@@ -31,3 +31,6 @@ Beide Workflows verwenden denselben Workspace. Dadurch kann der
 Destroy-Workflow die Ressourcen finden und abbauen, die der Apply-Workflow
 erstellt hat. Die State-Sperre verhindert, dass gleichzeitige Vorgänge
 denselben State verändern.
+
+## GitHub Repolink:
+https://github.com/SimSta123/Terraform-Workshop-3

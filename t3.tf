@@ -16,7 +16,7 @@ terraform {
 }
 
 # Konfiguriert den AWS-Provider.
-# Zugangsdaten kommen aus den PowerShell-Umgebungsvariablen.
+# Zugangsdaten kommen aus den HCP-Umgebungsvariablen.
 provider "aws" {
   # AWS-Region festlegen.
   region = "us-east-1"
